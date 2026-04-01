@@ -1,0 +1,17 @@
+export type Page = 
+  | 'Dashboard' 
+  | 'Billing / POS' 
+  | 'Sales List' 
+  | 'Sale Returns' 
+  | 'Customers' 
+  | 'Suppliers' 
+  | 'Purchase Management' 
+  | 'Products List' 
+  | 'Add Product' 
+  | 'Inventory / Stock' 
+  | 'Sales Report' 
+  | 'Stock Report' 
+  | 'Customer Due Report' 
+  | 'Supplier Payable Report' 
+  | 'User Management' 
+  | 'Settings';

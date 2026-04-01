@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-sidebar: var(--sidebar);
+  --color-content: var(--content);
+  --color-card: var(--card);
+  --color-text-main: var(--text-main);
+  --color-muted: var(--muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-input: 6px;
+
+  --shadow-card: var(--shadow-card-val);
+  --shadow-hover: var(--shadow-hover-val);
+}
+
+:root {
+  --primary: #00E5A0;
+  --secondary: #0057FF;
+  --sidebar: #0F172A;
+  --content: #F8FAFC;
+  --card: #FFFFFF;
+  --text-main: #1E293B;
+  --muted: #64748B;
+  --border-subtle: #E2E8F0;
+  --danger: #EF4444;
+  --warning: #F59E0B;
+  --shadow-card-val: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-hover-val: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.dark {
+  --primary: #00E5A0;
+  --secondary: #3B82F6;
+  --sidebar: #020617;
+  --content: #0F172A;
+  --card: #1E293B;
+  --text-main: #F1F5F9;
+  --muted: #94A3B8;
+  --border-subtle: #334155;
+  --danger: #F87171;
+  --warning: #FBBF24;
+  --shadow-card-val: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-hover-val: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+body {
+  background-color: var(--content);
+  color: var(--text-main);
+}
+
+/* Dark Mode Overrides for Hardcoded Hex Colors */
+.dark .bg-white { background-color: var(--card) !important; }
+.dark .text-\[\#1E293B\] { color: var(--text-main) !important; }
+.dark .text-\[\#64748B\] { color: var(--muted) !important; }
+.dark .text-\[\#94A3B8\] { color: var(--muted) !important; }
+.dark .border-\[\#E2E8F0\] { border-color: var(--border-subtle) !important; }
+.dark .bg-\[\#F8FAFC\] { background-color: var(--content) !important; }
+.dark .bg-\[\#F1F5F9\] { background-color: var(--content) !important; }
+.dark .bg-\[\#E2E8F0\] { background-color: var(--border-subtle) !important; }
+.dark .divide-\[\#E2E8F0\] > :not([hidden]) ~ :not([hidden]) { border-color: var(--border-subtle) !important; }
+.dark .ring-\[\#E2E8F0\] { --tw-ring-color: var(--border-subtle) !important; }
+.dark .placeholder\:text-\[\#94A3B8\]::placeholder { color: var(--muted) !important; }
+.dark .placeholder\:text-\[\#64748B\]::placeholder { color: var(--muted) !important; }
+.dark .hover\:bg-\[\#F8FAFC\]:hover { background-color: var(--content) !important; }
+.dark .hover\:bg-\[\#F1F5F9\]:hover { background-color: var(--content) !important; }
+.dark .hover\:text-\[\#1E293B\]:hover { color: var(--text-main) !important; }
+.dark .hover\:border-\[\#94A3B8\]:hover { border-color: var(--muted) !important; }
+
+/* Sidebar overrides */
+.dark .bg-\[\#0F172A\] { background-color: var(--sidebar) !important; }
+.dark .bg-\[\#1E293B\] { background-color: var(--card) !important; }
+.dark .border-\[\#1E293B\] { border-color: var(--border-subtle) !important; }
+.dark .border-\[\#334155\] { border-color: var(--border-subtle) !important; }
+.dark .hover\:bg-\[\#1E293B\]\/50:hover { background-color: rgba(30, 41, 59, 0.5) !important; }
+
+/* Specific fixes for buttons to keep text visible */
+.dark .text-\[\#0F172A\] { color: #0F172A !important; }
+
+/* Secondary color overrides */
+.dark .text-\[\#0057FF\] { color: var(--secondary) !important; }
+.dark .bg-\[\#0057FF\] { background-color: var(--secondary) !important; }
+.dark .bg-\[\#0057FF\]\/10 { background-color: rgba(59, 130, 246, 0.1) !important; }
+.dark .hover\:text-\[\#0057FF\]:hover { color: var(--secondary) !important; }
+.dark .hover\:bg-\[\#0057FF\]\/10:hover { background-color: rgba(59, 130, 246, 0.1) !important; }
+.dark .from-\[\#0057FF\] { --tw-gradient-from: var(--secondary) var(--tw-gradient-from-position) !important; }
+.dark .to-\[\#0057FF\] { --tw-gradient-to: var(--secondary) var(--tw-gradient-to-position) !important; }
+
+/* Danger and Warning overrides */
+.dark .text-\[\#EF4444\] { color: var(--danger) !important; }
+.dark .bg-\[\#EF4444\] { background-color: var(--danger) !important; }
+.dark .bg-\[\#EF4444\]\/10 { background-color: rgba(248, 113, 113, 0.1) !important; }
+.dark .hover\:text-\[\#EF4444\]:hover { color: var(--danger) !important; }
+.dark .hover\:bg-\[\#EF4444\]\/10:hover { background-color: rgba(248, 113, 113, 0.1) !important; }
+
+.dark .text-\[\#F59E0B\] { color: var(--warning) !important; }
+.dark .bg-\[\#F59E0B\] { background-color: var(--warning) !important; }
+.dark .bg-\[\#F59E0B\]\/10 { background-color: rgba(251, 191, 36, 0.1) !important; }
+.dark .hover\:text-\[\#F59E0B\]:hover { color: var(--warning) !important; }
+.dark .hover\:bg-\[\#F59E0B\]\/10:hover { background-color: rgba(251, 191, 36, 0.1) !important; }
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--border-subtle);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--muted);
+}
